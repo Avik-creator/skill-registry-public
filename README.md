@@ -39,7 +39,7 @@ sequenceDiagram
     CLI->>Registry: fetch skill index
     Registry-->>Dev: show available skills
 
-    Dev->>CLI: install &lt;skill&gt;
+    Dev->>CLI: install (skill)
     CLI->>Registry: resolve skill source
     CLI->>Cache: fetch & store in ~/.ai-skills-registry/
     CLI->>Agents: sync to Cursor, Claude, Windsurf...
